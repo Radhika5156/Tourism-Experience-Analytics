@@ -583,9 +583,7 @@ if page == "Dashboard":
                 use_container_width=True
             )
 
-        st.success(
-            "Dashboard successfully updated using selected filters!"
-        )
+       
 
 
 # =====================================================
