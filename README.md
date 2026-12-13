@@ -30,6 +30,27 @@ The project uses Python, machine learning, data visualization, SQL, and Streamli
 
 ## Project Features
 
+## Application Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png.png)
+
+### Exploratory Data Analysis
+![EDA](screenshots/eda.png)
+
+### Rating Prediction
+![Rating Prediction](screenshots/rating_prediction.png.png)
+
+### Visit Mode Prediction
+![Visit Mode](screenshots/visit_mode.png.png)
+
+### Attraction Recommendation
+![Recommendation](screenshots/recommendation.png.png)
+
+### SQL Tourism Analysis
+![SQL Tourism Analysis](screenshots/sql_analysis.png.png)
+
+
 ### 1. Dashboard
 - Total transactions, tourists, and attractions.
 - Average tourist rating.
