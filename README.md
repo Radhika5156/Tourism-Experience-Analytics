@@ -36,7 +36,7 @@ The project uses Python, machine learning, data visualization, SQL, and Streamli
 ![Dashboard](screenshots/dashboard.png.png)
 
 ### Exploratory Data Analysis
-![EDA](screenshots/eda.png)
+![EDA](screenshots/eda.png.png)
 
 ### Rating Prediction
 ![Rating Prediction](screenshots/rating_prediction.png.png)
